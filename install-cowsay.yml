@@ -1,0 +1,7 @@
+- hosts: tilth
+  become: true
+  tasks:
+   - name: install cowsay
+     apt:
+      name: cowsay
+      state: present
